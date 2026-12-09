@@ -10,7 +10,7 @@ tags:
 work_strand: WS2
 authors:
   - name: "Konstantinos Despoinidis"
-    organisation: "LIONCODE PC"
+    organisation: "Lioncode EE"
 related_assets:
   - "https://github.com/LioncodeYourITPeople/GeoTwin-ELBG/blob/main/TODO"
   - "https://github.com/LioncodeYourITPeople/ldt4ssc-geotwin/blob/main/docs/status.md"

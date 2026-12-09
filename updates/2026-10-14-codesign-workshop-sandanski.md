@@ -10,7 +10,7 @@ tags:
 work_strand: WS2
 authors:
   - name: "Konstantinos Despoinidis"
-    organisation: "LIONCODE PC"
+    organisation: "Lioncode EE"
 related_event:
   name: "GeoTwin ELBG co-design workshop — Sandanski"
   location: "Online (Municipality of Sandanski, Bulgaria)"

@@ -13,7 +13,7 @@ implementation lives in
 
 The pilot runs from 31 August 2026 to 29 February 2028 (grant
 agreement). Partners are
-LIONCODE PC (lead), the Municipality of Nestos, the Municipality of
+Lioncode EE (lead), the Municipality of Nestos, the Municipality of
 Sandanski, the Kavala Chamber of Commerce, and LabGeo at the Aristotle
 University of Thessaloniki. Metadata for the aggregator is in
 [`pilot.yaml`](pilot.yaml).

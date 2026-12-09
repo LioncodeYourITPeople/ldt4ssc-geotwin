@@ -49,7 +49,7 @@ focus_areas:
 
 # The consortium members participating in this pilot
 consortium:
-  - name: LIONCODE PC
+  - name: Lioncode EE
     role: Pilot lead
     country_code: GR
     website: https://lioncode.gr
@@ -73,7 +73,7 @@ consortium:
 contact:
   name: Chrysafis Nathanailidis
   email: nathanailidis@lioncode.gr
-  organisation: LIONCODE PC
+  organisation: Lioncode EE
 
 # Date the pilot started (ISO 8601 format: YYYY-MM-DD)
 start_date: 2026-08-31
