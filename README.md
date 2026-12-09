@@ -11,7 +11,8 @@ updates, a short status note, and pointers to shared outputs. The
 implementation lives in
 [GeoTwin-ELBG](https://github.com/LioncodeYourITPeople/GeoTwin-ELBG).
 
-The pilot runs from 1 June 2026 to 30 November 2027. Partners are
+The pilot runs from 31 August 2026 to 29 February 2028 (grant
+agreement). Partners are
 LIONCODE PC (lead), the Municipality of Nestos, the Municipality of
 Sandanski, the Kavala Chamber of Commerce, and LabGeo at the Aristotle
 University of Thessaloniki. Metadata for the aggregator is in

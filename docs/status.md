@@ -5,7 +5,8 @@ Snapshot of GeoTwin ELBG development. The dated record is in
 [GeoTwin-ELBG](https://github.com/LioncodeYourITPeople/GeoTwin-ELBG),
 with history from 18 June 2026 to 7 December 2026.
 
-The pilot itself runs until 30 November 2027. This page describes the
+The pilot itself runs from 31 August 2026 to 29 February 2028 under
+the grant agreement. This page describes the
 software, not a production service in Nestos or Sandanski.
 
 ## What the platform contains
@@ -75,9 +76,11 @@ PointOfInterest, plus a small GeoTwin extension. See
 ## What is not live
 
 - No Hetzner production deployment and no municipal acceptance test.
-- No co-design workshop or citizen consultation is recorded in the
-  repository (Participate is integrated technically, not cited as a
-  held consultation).
+- Online co-design workshops with each municipality: Nestos on 8 October
+  2026 and Sandanski on 14 October 2026. See the
+  [8 October](../updates/2026-10-08-codesign-workshop-nestos.md) and
+  [14 October](../updates/2026-10-14-codesign-workshop-sandanski.md)
+  event posts.
 - Production disaster recovery is still open: off-site backups,
   monitoring alerts, Keycloak production mode, and a stated recovery
   point and recovery time.

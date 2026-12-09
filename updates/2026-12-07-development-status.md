@@ -34,7 +34,9 @@ LDT4SSC ecosystem alignment. The refreshed snapshot is in
 ## Not claimed
 
 - No Hetzner production deployment or municipal user-acceptance test.
-- No recorded citizen consultation despite Participate integration.
+- Co-design workshops with Nestos (8 October) and Sandanski (14 October)
+  are recorded as event posts; Participate is integrated for optional
+  citizen consultation later, not claimed as a held consultation.
 - DR, parallel CAMS slot backfill, incompatible-model error messaging,
   and production SMTP remain open.
 - Marketplace publication in the Toolbox registry is documented, not

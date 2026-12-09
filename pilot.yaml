@@ -76,10 +76,10 @@ contact:
   organisation: LIONCODE PC
 
 # Date the pilot started (ISO 8601 format: YYYY-MM-DD)
-start_date: 2026-06-01
+start_date: 2026-08-31
 
-# Optional: expected end date of the pilot (18 months)
-end_date: 2027-11-30
+# Expected end date per the grant agreement
+end_date: 2028-02-29
 
 # Optional: list of external repositories or websites associated with this pilot
 external_links:

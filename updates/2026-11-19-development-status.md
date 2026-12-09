@@ -36,7 +36,8 @@ snapshot is in [docs/status.md](../docs/status.md).
 ## Not claimed
 
 - No Hetzner production stack and no municipal user-acceptance test.
-- No citizen consultation or co-design workshop in repository history.
+- Online co-design workshops with Nestos (8 October 2026) and Sandanski
+  (14 October 2026); see the event posts under `updates/`.
 - Production DR, parallel CAMS slot retrieves, and clear errors on
   incompatible model files remain open.
 - Optional migration from the custom model registry to MLflow is still

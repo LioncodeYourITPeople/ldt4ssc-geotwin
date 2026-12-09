@@ -7,7 +7,7 @@ current picture rather than a single day's note.
 
 | Document | What it is |
 | --- | --- |
-| [status.md](status.md) | Snapshot as of 6 October 2026: what the platform contains, and what is not live. |
+| [status.md](status.md) | Snapshot as of 7 December 2026: what the platform contains, and what is not live. |
 
 Platform architecture, ingestion, machine learning, and the user
 manuals are maintained in the implementation repository:
